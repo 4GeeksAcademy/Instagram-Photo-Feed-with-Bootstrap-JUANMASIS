@@ -1,0 +1,26 @@
+    /*Espacios iguales en Grid */
+
+    .ig-grid {
+        --bs-gutter-x: 12px;
+        --bs-gutter-y: 12px;
+    }
+
+    .ig-grid img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* Separación entre posts verticales */
+    .vertical-post .card {
+        margin-bottom: 20px; 
+    }
+
+
+    p {
+        text-shadow: 1px 1px 2px rgba(187, 168, 168, 0.5);
+    }
+
+    .card {
+        box-shadow: 0 5px 10px rgba(223, 98, 98, 0.5);
+    }
